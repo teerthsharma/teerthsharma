@@ -6,6 +6,8 @@
 <a href="https://teerth.dev"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://teerth.blog"><b>Essays</b></a> &nbsp;·&nbsp; <a href="Teerth_Sharma_Resume.pdf"><b>Résumé (PDF)</b></a> &nbsp;·&nbsp; <a href="https://www.evilseal.si">3D portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/teerth-sharma-seal">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0005-0882-9168">ORCID</a> &nbsp;·&nbsp; <code>teerth@evilseal.si</code> &nbsp;·&nbsp; Banglore, India
 </p>
 
+<p align="center"><a href="https://github.com/sponsors/teerthsharma"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor Teerth Sharma on GitHub"></a></p>
+
 I make systems that already run at scale use less memory, run faster, and give the same answer twice. 
 
 <p align="center"><a href="https://github.com/pulls?q=is%3Apr+author%3Ateerthsharma+is%3Amerged+sort%3Aupdated-desc"><img src="commits.svg" alt="Sixteen upstream contributions merged in 2026, thirteen of them into production ML infrastructure"></a></p>
