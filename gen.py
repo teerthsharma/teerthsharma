@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render the animated ticker cards for the profile README.
 
-Each card cycles one entry at a time: 14 upstream landings, 8 projects. The
+Each card cycles one entry at a time: 16 upstream landings, 8 projects. The
 slides are plain CSS keyframes on opacity plus a small translate, which GitHub
 serves through its image proxy intact -- no SMIL, no scripts, no web fonts.
 
@@ -144,6 +144,10 @@ COMMITS = [
      "Python - 0-dim persistence, 0 diffs vs a brute-force oracle on 60,000 series", "#3572A5"),
     ("tensorflow/tensorflow", "#128930", "Combined NMS ordering made total",
      "C++ - all 35,018 oracle cases match, was 24,716; 22% faster", "#f34b7d"),
+    ("meta/zstd", "#4724", "Dictionary trainer stops deleting segments",
+     "C - wrongful deletions 51 to 0 over 3 corpora; 49/49 round-trips identical", "#555555"),
+    ("NVIDIA/warp", "#2421", "179x faster graph coloring, same colors",
+     "C++ - MCS restart scan resumes at last hit; 2.36 s to 13.2 ms in Newton", "#f34b7d"),
 ]
 
 SYSTEMS = [
@@ -168,9 +172,9 @@ SYSTEMS = [
 if __name__ == "__main__":
     ok = card(
         "commits.svg",
-        "Fourteen upstream contributions merged in 2026, twelve of them into production ML infrastructure",
+        "Sixteen upstream contributions merged in 2026, thirteen of them into production ML infrastructure",
         "upstream $ git log --author=teerthsharma --merged --year=2026",
-        "14 merged - DeepMind, Google, OpenAI, NVIDIA, Meta, open2c, AnyPS5",
+        "16 merged - DeepMind, Google, OpenAI, NVIDIA, Meta, open2c, AnyPS5",
         COMMITS,
     )
     ok &= card(
