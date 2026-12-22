@@ -38,6 +38,11 @@ I make systems that already run at scale use less memory, run faster, and give t
 
 </details>
 
+## Papers
+
+- **[π₀ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse](https://arxiv.org/abs/2612.32432)** · sole author, arXiv:2612.32432, December 2026. When a model gives different entities the same answer, that collapse alone proves a lower bound on how many answers are wrong, with no ground truth: at least `n − |π₀|` of `n` when correct answers are distinct. Formalized in Lean 4: 51 trusted statements accepted by the Lean kernel and four independent re-implementations, 16 of them certificates about DistilGPT-2, SmolLM2-135M and Qwen2.5-0.5B.
+- **[Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic](https://arxiv.org/abs/2612.32411)** · with Aman Bhardwaj, arXiv:2612.32411, December 2026. What a latent state must keep to answer a given family of future tests. On a compact state set, every continuous, minimal, exact realization into a Hausdorff latent has the same reachable topology, though its distances may differ. Lean 4 checks the core constructions and bounds. The results concern exact task sufficiency, not the performance of a trained model.
+
 ## Systems and research
 
 <p align="center"><a href="https://github.com/teerthsharma?tab=repositories&sort=stargazers"><img src="systems.svg" alt="Selected systems and topology research projects"></a></p>
